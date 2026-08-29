@@ -33,11 +33,7 @@ spring:
                 - StripPrefix=2
                 - name: Authentication
                 - AddRequestHeader=X-Custom-Header, Siddhant
-
-eureka:
-  client:
-    service-url:
-      defaultZone: http://localhost:8761/eureka
+                
 
 jwt:
   secretKey: sdfoijsefoiejofergjeogjidgfidhggoihegsagodfl3r42j35h2k4h54kjh75k6h6k4jh3kjthdkfdgsj
